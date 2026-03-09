@@ -1,0 +1,21 @@
+# Don't accidentally commit filled-in personal versions
+# If you use this repo as your working directory (not recommended),
+# these patterns protect common backup/archive names
+
+*-filled.md
+*-personal.md
+*-mine.md
+archive/
+backup/
+*.bak
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
